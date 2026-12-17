@@ -1,0 +1,5 @@
+wrangler.jsonc
+node_modules/
+.wrangler/
+.env
+*.env

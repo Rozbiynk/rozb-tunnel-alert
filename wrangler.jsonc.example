@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rozb-tunnel-alert",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-13",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "TELEGRAM_TOPIC_ID": "1",
+    "DIRECT_CHECK_URL": "https://status.example.com/",
+    "TUNNEL_ID": "00000000-0000-0000-0000-000000000000",
+    "TUNNEL_NAME": "my-tunnel",
+    "SERVER_NAME": "my-server",
+    "DIRECT_TIMEOUT_MS": "5000"
+  }
+  // Secrets (set via Workers API / wrangler secret put):
+  // - WEBHOOK_SECRET
+  // - TELEGRAM_TOKEN
+  // - TELEGRAM_CHAT
+}
